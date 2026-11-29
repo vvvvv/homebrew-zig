@@ -4,10 +4,10 @@ cask "zig@nightly" do
   homepage "https://ziglang.org/"
 
   arch arm: "aarch64-macos", intel: "x86_64-macos"
-  version "0.18.0-dev.1335+e73250965"
+  version "0.18.0-dev.1339+1ca205940"
 
-  sha256 arm: "d76794d6a1fdaca1c7b4dacc640a14ff54adcdf8636e9f7f13ba056653ae61ae",
-        intel: "f687f2d0cd13002e6fb42f40cfb69189b181e93058f96d049070dda2c29ddf7e"
+  sha256 arm: "bbd1273b44cb97c4d92313d557363effefa6f2fdcb13d5f7c6f796e363f969a6",
+        intel: "14210a87de72d189edca336a9ce641852377764674e2412ea129249c5422b502"
 
   url "https://ziglang.org/builds/zig-#{arch}-#{version}.tar.xz"
 
